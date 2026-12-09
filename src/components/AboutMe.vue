@@ -5,7 +5,7 @@
 
     <body>
         <div class="header-image">
-            <img src="../assets/Los_Angeles.jpg" class="" alt="Photo by Cedric Letsch on Unsplash">
+            <img src="../assets/Los_Angeles.jpg" alt="Photo by Cedric Letsch on Unsplash">
         </div>
 
         <div class="about-me-body">
@@ -27,126 +27,6 @@
                     <p>More recently, he has revised and resubmitted to Cambridge University Press a seven-chapter book manuscript, Denial, Deterrence, and Disenchantment: Why Many Never Immigrate. The book focuses in detail on how three mechanisms reduce the number of people who eventually immigrate and generate different sub-populations of might-have-been-immigrants: 1) the denial of visas, 2) how those who would like to apply for visas become deterred from doing so, and 3) how those who aspire to immigrant into a country become disenchanted after arriving and give up on immigrating.</p>
 
                 </div>
-            </div>
-
-            <!-- INVITED TALKS -->
-
-            <div class="about-me-news">
-
-                <div class="news-title">
-                    <div class="wrapper">
-                        <h1>Invited Talks</h1>
-                    </div>
-                </div>
-
-                <div class="wrapper">
-                    <ul>
-
-                        <li>
-                            <b><i>Denial, Deterrence, and Disenchantment: Why Many Never Immigrate</i></b>, at University of Lisbon (May 2026), Trinity College Dublin (June 2026), University of Antwerp (July 2026), European Sociological Association Biennial Meeting in Warsaw, Poland (August 2026), Eötvös Loránd University (September 2026), Institute for Social Research and Institute for Migration Research, University of Bologna, European University Institute, University of Turin, Vienna University of Economics and Business (October 2026), Trinity College Dublin, University of Belgrade Faculty of Law, Masaryk University Department of Sociology, Czech Academy of Sciences Institute of Sociology, Charles University’s Department of Social Geography and Regional Development (November 2026).
-                        </li>
-
-                        <li>
-                            <b>“Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network”</b> at Oscar Contrera’s April 26th, 2025 Ph.D. Graduate Seminar on Social Network Analysis, University of Texas at El Paso Department of Sociology.
-                        </li>
-
-                        <li>
-                            <b>“What Ties Individuals to a Society? How Mobility-Stability Capital Stratifies International Legal Mobility from Mainland China to the United States”</b> at Princeton University’s Center for Migration and Development (September 2024), Virginia Commonwealth University, Richmond, Virginia, USA (May 2024), National Taiwan University’s Department of Sociology (May 2024), Chinese University of Hong Kong’s Department of Sociology (January 2020), Hong Kong University of Science and Technology’s Department of Sociology (January 2020).
-                        </li>
-
-                        <li>
-                            <b>“The Gendered Ways Families Reduce International Migration and Mobility”</b>, May 2024, Corvinus University of Budapest’s Department of Sociology, Hungary.
-                        </li>
-
-                        <li>
-                            <b>“Ethics in Social Science Research About Human Behavior”</b>, March 2024, University of Texas A&amp;M, Stephenville, Texas, USA.
-                        </li>
-
-                        <li>
-                            <b>“Whom Do US Consular Officers Perceive As ‘Non-Immigrants’? How Cultural Habitus Stratifies Legal Mobility From China,”</b> at International Symposium on “International Migration: Theory, Policy and Empirical Research,” September 2019, Zhejiang University, Hangzhou, China.
-                        </li>
-
-                        <li>
-                            <b>“Immigration and Ethnic Los Angeles,”</b> Guest Speaker for UCLA Asia Pacific Center-Zhejiang University’s Social Science Summer Institute course on “Contemporary American Society, Politics and Social Stratification,” August 2019, UCLA.
-                        </li>
-
-                        <li>
-                            <b>“The Relationship Between Internal Migration Within China and International Migration Beyond China,”</b> Chunni Zhang’s Sociology of <i>Migration in China</i> Graduate Seminar, April 2016, Peking University Sociology Department, Beijing, China.
-                        </li>
-
-                    </ul>
-                </div>
-
-            </div>
-
-            <!-- CONFERENCE PRESENTATIONS -->
-
-            <div class="about-me-news">
-
-                <div class="news-title">
-                    <div class="wrapper">
-                        <h1>Conference Presentations (Selected)</h1>
-                    </div>
-                </div>
-
-                <div class="wrapper">
-                    <ul>
-
-                        <li>
-                            <b>“Why Do Most Who Consider Emigrating Never Do So and Others Take So Long To Emigrate?: How Mental Health, Political Awareness and Ideology, and Historical Events Raised the Probability, Timing, and Speed of Mass Emigration from Hong Kong”</b>, British Population Studies Association Annual Meeting in Canterbury, 2026.
-                        </li>
-
-                        <li>
-                            <b>“Imagining the Immobile and the Mobile: Differences in How Residents of Africa and Europe Characterize Authorized Migrants, Unauthorized Migrants, and Involuntarily Immobile Potential Migrants”</b>, 2026 European International Studies Association’s Annual Meeting, Lisbon, Portugal.
-                        </li>
-
-                        <li>
-                            <b>“From Collectively Empowered To Individually Powerless: How Trickle-down Autocratization Politically Impacts the Everyday Lives of the Less Politically Engaged”</b>, American Sociological Association’s 2026 Annual Meeting in New York City.
-                        </li>
-
-                        <li>
-                            <b>“When Symbolic and Unintended Policy Impacts Are Greater Than Intended Impacts: Why a Targeted Travel Ban Mostly Reduced Visitors from Non-Targeted Countries”</b>, American Sociological Association’s 2026 Annual Meeting in New York City.
-                        </li>
-
-                        <li>
-                            <b>“Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network,”</b> 2026 Global Political Economy Conference at University of British Columbia.
-                        </li>
-
-                        <li>
-                            <b>“If No Voice, Who Exits?: How the Famous Dissidents An Autocracy Prevents From Emigrating Are Different From Those Who Emigrate, 1978-2023”</b>, 2026 Crimmigration Control International Network of Studies (CINETS) Conference, Leiden University, the Netherlands, July 2026.
-                        </li>
-
-                        <li>
-                            <b>“Not Settled Enough to Be Internationally Mobile: How Deadlines in the Life Course Schedule Deter Potential Immigrants,”</b> Society for Longitudinal and Life-Course Studies Research Conference, at Vrije Universiteit Brussel, in Brussels, Belgium, June 2026.
-                        </li>
-
-                        <li>
-                            <b>“Why Do Most Who Consider Emigrating Never Do So and Others Take So Long To Emigrate?: How Mental Health, Political Awareness and Ideology, and Historical Events Raised the Probability, Timing, and Speed of Mass Emigration from Hong Kong”</b>, Session on Population Processes and the Life Course, American Sociological Association’s Annual Meeting, Chicago, Illinois, USA, August 2025.
-                        </li>
-
-                        <li>
-                            <b>“Impact of Emmett Till Moment and ‘Good Guy with a Gun’ on Gun Control Opinions”</b> at <i>Political Communication</i> paper session, at 2024 Annual Meeting of American Political Science Association, Philadelphia, USA. September 2024.
-                        </li>
-
-                        <li>
-                            <b>“How Assimilation(ism) Can Perpetuate the Problems of Migrant-Destination Societies: A Critically Reflexive Theory About What Societies Expect Their Immigrants to Become.”</b> Session <i>(Im)migration</i>, the Inaugural British Journal of Sociology Conference in London, Britain. April 2024.
-                        </li>
-
-                        <li>
-                            <b>“Cultural Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network”</b> (presented with coauthor Peng Huang), Presentation in Paper Session <i>Globalization</i> at 2023 Annual Meeting of American Political Science Association, Los Angeles, USA. September 2023.
-                        </li>
-
-                        <li>
-                            <b>“Familial Ties As a Gendered Deterrent Force of International Migration and Travel From China,”</b> International Chinese Sociological Association (ICSA) Annual Meeting, New York City, USA, August 2019.
-                        </li>
-
-                        <li>
-                            Around 20 other oral and poster presentations at the annual meetings of the American Sociological Association, the Population Association of America, the International Sociological Association, the American Political Science Association, the International Chinese Sociological Association, and smaller conferences, 2014-2024.
-                        </li>
-
-                    </ul>
-                </div>
-
             </div>
 
             <!-- NEWS AND EVENTS -->
@@ -185,7 +65,7 @@
 
                             <li><b>April 18th</b>: Thomas, Jacob. “Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network”, Presentation in Paper Session Migration Around the World at 2024 Population Association of America Annual Meeting, Columbus, Ohio, USA.</li>
 
-                            <li><b>March 27th</b> Cambridge University Press offers a book contract from for my manuscript Denial, Deterrence, and Disenchantment: Why Many Never Immigrate</li>
+                            <li><b>March 27th</b>: Cambridge University Press offers a book contract from for my manuscript Denial, Deterrence, and Disenchantment: Why Many Never Immigrate</li>
 
                             <li><b>February 5th</b>: Symbolic Interaction accepts for article publication my paper "Visual Art as a Channel and Embodiment of Symbolic Interaction Between Migrants and the Native-born"</li>
 
@@ -308,64 +188,190 @@
                 </div>
             </div>
 
+            <!-- INVITED TALKS -->
+
+            <div class="about-me-news">
+
+                <div class="news-title">
+                    <div class="wrapper">
+                        <h1>Invited Talks</h1>
+                    </div>
+                </div>
+
+                <div class="news-content wrapper">
+                    <ul>
+
+                        <li>
+                            <b><i>Denial, Deterrence, and Disenchantment: Why Many Never Immigrate</i></b>, at University of Lisbon (May 2026), Trinity College Dublin (June 2026), University of Antwerp (July 2026), European Sociological Association Biennial Meeting in Warsaw, Poland (August 2026), Eötvös Loránd University (September 2026), Institute for Social Research and Institute for Migration Research, University of Bologna, European University Institute, University of Turin, Vienna University of Economics and Business (October 2026), Trinity College Dublin, University of Belgrade Faculty of Law, Masaryk University Department of Sociology, Czech Academy of Sciences Institute of Sociology, Charles University’s Department of Social Geography and Regional Development (November 2026).
+                        </li>
+
+                        <li>
+                            <b>“Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network”</b> at Oscar Contrera’s April 26th, 2025 Ph.D. Graduate Seminar on Social Network Analysis, University of Texas at El Paso Department of Sociology.
+                        </li>
+
+                        <li>
+                            <b>“What Ties Individuals to a Society? How Mobility-Stability Capital Stratifies International Legal Mobility from Mainland China to the United States”</b> at Princeton University’s Center for Migration and Development (September 2024), Virginia Commonwealth University, Richmond, Virginia, USA (May 2024), National Taiwan University’s Department of Sociology (May 2024), Chinese University of Hong Kong’s Department of Sociology (January 2020), Hong Kong University of Science and Technology’s Department of Sociology (January 2020).
+                        </li>
+
+                        <li>
+                            <b>“The Gendered Ways Families Reduce International Migration and Mobility”</b>, May 2024, Corvinus University of Budapest’s Department of Sociology, Hungary.
+                        </li>
+
+                        <li>
+                            <b>“Ethics in Social Science Research About Human Behavior”</b>, March 2024, University of Texas A&amp;M, Stephenville, Texas, USA.
+                        </li>
+
+                        <li>
+                            <b>“Whom Do US Consular Officers Perceive As ‘Non-Immigrants’? How Cultural Habitus Stratifies Legal Mobility From China,”</b> at International Symposium on “International Migration: Theory, Policy and Empirical Research,” September 2019, Zhejiang University, Hangzhou, China.
+                        </li>
+
+                        <li>
+                            <b>“Immigration and Ethnic Los Angeles,”</b> Guest Speaker for UCLA Asia Pacific Center-Zhejiang University’s Social Science Summer Institute course on “Contemporary American Society, Politics and Social Stratification,” August 2019, UCLA.
+                        </li>
+
+                        <li>
+                            <b>“The Relationship Between Internal Migration Within China and International Migration Beyond China,”</b> Chunni Zhang’s Sociology of <i>Migration in China</i> Graduate Seminar, April 2016, Peking University Sociology Department, Beijing, China.
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CONFERENCE PRESENTATIONS -->
+
+            <div class="about-me-news">
+
+                <div class="news-title">
+                    <div class="wrapper">
+                        <h1>Conference Presentations (Selected)</h1>
+                    </div>
+                </div>
+
+                <div class="news-content wrapper">
+                    <ul>
+
+                        <li>
+                            <b>“Why Do Most Who Consider Emigrating Never Do So and Others Take So Long To Emigrate?: How Mental Health, Political Awareness and Ideology, and Historical Events Raised the Probability, Timing, and Speed of Mass Emigration from Hong Kong”</b>, British Population Studies Association Annual Meeting in Canterbury, 2026.
+                        </li>
+
+                        <li>
+                            <b>“Imagining the Immobile and the Mobile: Differences in How Residents of Africa and Europe Characterize Authorized Migrants, Unauthorized Migrants, and Involuntarily Immobile Potential Migrants”</b>, 2026 European International Studies Association’s Annual Meeting, Lisbon, Portugal.
+                        </li>
+
+                        <li>
+                            <b>“From Collectively Empowered To Individually Powerless: How Trickle-down Autocratization Politically Impacts the Everyday Lives of the Less Politically Engaged”</b>, American Sociological Association’s 2026 Annual Meeting in New York City.
+                        </li>
+
+                        <li>
+                            <b>“When Symbolic and Unintended Policy Impacts Are Greater Than Intended Impacts: Why a Targeted Travel Ban Mostly Reduced Visitors from Non-Targeted Countries”</b>, American Sociological Association’s 2026 Annual Meeting in New York City.
+                        </li>
+
+                        <li>
+                            <b>“Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network,”</b> 2026 Global Political Economy Conference at University of British Columbia.
+                        </li>
+
+                        <li>
+                            <b>“If No Voice, Who Exits?: How the Famous Dissidents An Autocracy Prevents From Emigrating Are Different From Those Who Emigrate, 1978-2023”</b>, 2026 Crimmigration Control International Network of Studies (CINETS) Conference, Leiden University, the Netherlands, July 2026.
+                        </li>
+
+                        <li>
+                            <b>“Not Settled Enough to Be Internationally Mobile: How Deadlines in the Life Course Schedule Deter Potential Immigrants,”</b> Society for Longitudinal and Life-Course Studies Research Conference, at Vrije Universiteit Brussel, in Brussels, Belgium, June 2026.
+                        </li>
+
+                        <li>
+                            <b>“Why Do Most Who Consider Emigrating Never Do So and Others Take So Long To Emigrate?: How Mental Health, Political Awareness and Ideology, and Historical Events Raised the Probability, Timing, and Speed of Mass Emigration from Hong Kong”</b>, Session on Population Processes and the Life Course, American Sociological Association’s Annual Meeting, Chicago, Illinois, USA, August 2025.
+                        </li>
+
+                        <li>
+                            <b>“Impact of Emmett Till Moment and ‘Good Guy with a Gun’ on Gun Control Opinions”</b> at <i>Political Communication</i> paper session, at 2024 Annual Meeting of American Political Science Association, Philadelphia, USA. September 2024.
+                        </li>
+
+                        <li>
+                            <b>“How Assimilation(ism) Can Perpetuate the Problems of Migrant-Destination Societies: A Critically Reflexive Theory About What Societies Expect Their Immigrants to Become.”</b> Session <i>(Im)migration</i>, the Inaugural British Journal of Sociology Conference in London, Britain. April 2024.
+                        </li>
+
+                        <li>
+                            <b>“Cultural Affinity and Inequality in the Global Structure of the Visa-Free Mobility Network”</b> (presented with coauthor Peng Huang), Presentation in Paper Session <i>Globalization</i> at 2023 Annual Meeting of American Political Science Association, Los Angeles, USA. September 2023.
+                        </li>
+
+                        <li>
+                            <b>“Familial Ties As a Gendered Deterrent Force of International Migration and Travel From China,”</b> International Chinese Sociological Association (ICSA) Annual Meeting, New York City, USA, August 2019.
+                        </li>
+
+                        <li>
+                            Around 20 other oral and poster presentations at the annual meetings of the American Sociological Association, the Population Association of America, the International Sociological Association, the American Political Science Association, the International Chinese Sociological Association, and smaller conferences, 2014-2024.
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
         </div>
     </body>
 </template>
 
 <style scoped>
-    .news-content{
-        margin-bottom: 400px;
+
+    .news-content {
+        margin-bottom: 0;
     }
 
-    h2{
-        margin-bottom: 30px;
+    .news-content > div + div {
+        margin-top: 30px;
+    }
+
+    h2 {
+        margin-bottom: 15px;
         font-weight: bold;
     }
 
-    li{
+    li {
         margin-bottom: 10px;
     }
 
-    .about-me-intro > p{
-        margin-top:50px;
+    .about-me-intro > p {
+        margin-top: 30px;
     }
 
-    .about-me-body{
-        margin-top:100px;
+    .about-me-body {
+        margin-top: 60px;
+        padding-bottom: 80px;
     }
 
-    .about-me-news{
-        margin-top:200px;
+    .about-me-news {
+        margin-top: 60px;
     }
 
-    .news-title h1{
+    .news-title h1 {
         font-weight: bold;
+        margin: 0;
     }
 
-    .news-title{
+    .news-title {
         font-weight: bold;
         text-align: center;
-        padding:20px 0px;
-        margin-bottom:100px;
+        padding: 10px 0px;
+        margin-bottom: 20px;
     }
 
-    .header-image{
-        height:400px;
-        overflow:hidden;
-        display:flex;
+    .header-image {
+        height: 400px;
+        overflow: hidden;
+        display: flex;
     }
 
-    .header-image > img{
-        width:100%;
-        height:auto;
+    .header-image > img {
+        width: 100%;
+        height: auto;
         object-fit: cover;
     }
 
     .wrapper {
-        margin-left:auto;
-        margin-right:auto;
-        max-width:1200px;
-        padding-right:10px;
-        padding-left:10px;
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 1200px;
+        padding-right: 10px;
+        padding-left: 10px;
     }
+
 </style>
