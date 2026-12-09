@@ -119,7 +119,7 @@
                     <img src="../assets/reserve/photo_of_me.jpeg" alt="Thomas">
 
                     <div class="position">
-                        <h3>Jacob Richard2 Thomas(唐龙)</h3>
+                        <h3>Jacob Richard Thomas(唐龙)</h3>
                         <h4>Assistant Professor</h4>
                         <h5>Corvinus University of Budapest</h5>
                         <h5>Department of Sociology</h5>
