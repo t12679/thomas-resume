@@ -304,23 +304,7 @@ experiences. </p>
                     <div class="research-listing-content">
                         <div class="research-listing-content-description description-two wrapper">
                             <div class="description-text">
-                                <p>Drawing on his own studies of political philosophy and theory, another strand of <b>Jacob Thomas'</b> 
-                                    research synthesizes positivist empirical research on intenrational migration to build 
-                                    <span>reflexive and critical normative theories 
-                                    about how nation-states govern international migration and immigrants.</span> 
-                                    For example, he has critically examined the assumptions and implications of canonical and influential normative 
-                                    theories about migration, such as <span>cosmopolitanism, nationalism, liberalism, and communitarianism</span>, and how 
-                                    they fail to address  the concerns of both migrant-receiving societies and migrant-sending societies, thereby perpetuating to
-                                    migration flows that both societies find undesirable.
-                                    Not stopping with a critique, he then proposes alternative framework that incorporates the input of different groups
-                                    in both migrant-receiving and migrant-sending in generating a vision for a more just and truly international migration policy
-                                    based on the inequality between countries and colonial and postcolonial histories of harm suffered.
-                                    He also draws on interdisciplinary empirical studies of migrant acculturation to show how predominant and normative foundations of 
-                                    accepted social science theories of immigrant acculturation/integration/assimilation overlook how these processes perpetuate and 
-                                    exacerbate constitutive cultural problems of migrant-receiving societies. After providing a conceptual language to perceive
-                                    these subtle forces, he then suggests ways in which minority groups provide inspiration for alternative progressive paths of
-                                    acculturation into migrant-receiving society that helps them confront their pathologies.  
-                                    <span></span> </p>
+                                <a href="https://journals.sagepub.com/doi/pdf/10.1177/02685809251325014" target="_blank">Too local relative to what? Cross-national and cross-disciplinary variability in the tension between local and cosmopolitan coverage in nation-branded social science journals</a>
                             </div>
                             <img src="../assets/soc_pov_immig_2.jpg" width="600px" height="300px">
                         </div>
