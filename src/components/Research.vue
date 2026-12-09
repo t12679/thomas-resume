@@ -47,7 +47,7 @@
                     <div class="intro-shortcut">
                         <!-- <h4>Main Research Areas</h4> -->
                         <ul>
-                            <li><a href="#section_1">Might-have-been Immigrants</a></li>
+                            <li><a href="#section_1">Potential Migranta</a></li>
                             <li><a href="#section_2">Impact of Migration Policies</a></li>
                             <li><a href="#section_3">Media Representation of Migrants</a></li>
                             <li><a href="#section_4">Normative Theories about Migration</a></li>
@@ -60,7 +60,7 @@
                 <div class="research-listing" id="section_1">
                     <div class="research-listing-title" >
                         <div class="wrapper">
-                            <h2>RESEARCH ABOUT MIGHT-HAVE-BEEN-IMMIGRANTS OR POTENTIAL IMMIGRANTS</h2>
+                            <h2>RESEARCH ABOUT POTENTIAL IMMIGRANTS</h2>
                         </div>
                         <div class="flexbox wrapper">
                         </div>
