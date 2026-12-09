@@ -102,9 +102,8 @@
 <li>
     <div>
         <p>
-            <b><a href="https://journals.sagepub.com/doi/pdf/10.1177/01979183251329050" target="_blank">https://journals.sagepub.com/doi/pdf/10.1177/01979183251329050</a></b>
-            (Published in International Migration)
-        </p>
+    <b><a href="https://journals.sagepub.com/doi/pdf/10.1177/01979183251329050" target="_blank">Thomas, Jacob. "The Gendered Ways Families Reduce International Migration and Mobility." International Migration Review (2025).</a></b>
+</p>
         <img class="no_text_img" src="../assets/family_impact_international_migration_chart.jpg" width="600" style="height: auto;">
     </div>
 </li>
