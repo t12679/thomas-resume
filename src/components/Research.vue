@@ -18,8 +18,7 @@
             <section class="intro wrapper">
                 <h1>RESEARCH</h1>
                 <div class="intro-body">
-                    <div class="intro-text">
-                        <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/symb.1219" target="_blank">Art as a Channel and Embodiment of Symbolic Interaction Between Migrants and Non-Migrants</a>
+                    <div class="intro-text"> 
                         The research  of <b>Jacob Thomas</b> connects the fields of international migration control, inequality, and law by 
                         generating knowledge and theories about what ties people to their society and why we do not observe more international migration.
                         He focuses on how migration policies, bureaucracies, and social-cultural forces interact on multiple levels of society to prevent many 
@@ -239,25 +238,25 @@
                     <div class="research-listing-content">
                         <div class="research-listing-content-description description-two wrapper">
                             <div class="description-text">
-                                <p>The research interests of <b>Jacob Thomas</b> also focus on the <span>communication
-                                and media representations of migrants and their interactions with
-                                the native-born population.</span> <b>Thomas</b> investigates how different forms
-                                of communication, such as visual art, language, and social media,
-                                shape and reflect the identities, experiences, and perceptions of migrants
-                                and the host society. He examines the cases of various migrant groups, 
-                                such as <span>undocumented immigrants, refugees, and expatriates</span>.
-                                He analyzes the factors that influence the 
-                                communication and media representations of migrants, such as the 
-                            <span>political context, the cultural norms, and the psychological processes.</span> 
-                                He also evaluates the consequences of the communication and media 
-                                representations of migrants, such as the attitudes, emotions, and 
-                                behaviors of the media producers and consumers. He uses a variety 
-                                of methods and data, such as ethnographic observations, interviews,
-                                experiments, and content analysis, to provide a rich and nuanced 
-                                account of this important and timely phenomenon. With his coauthor Huang Peng
-                                also methodologically analyzes the
-                                benefits of drawing on complementary positionalities in qualitative field research and how it can augment
-                                    the quality of data uncovered. m </p>
+                                <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/symb.1219" target="_blank">Art as a Channel and Embodiment of Symbolic Interaction Between Migrants and Non-Migrants</a>
+                                <p>Many non-migrant politicians, journalists, and scholars in migrant destination societies often represent migrants with self-interested
+objectives and in specific instrumental ways based on stereotypes.
+Yet research on symbolic interaction reveals migrants are not passive
+victims. They actively and strategically shape their interactions
+with non-migrants. The artwork produced by Chinese migrant artists
+becomes a non-verbal channel through which the migrant can convey
+such challenges to non-migrants who can more empathetically
+appreciate these challenges. By analyzing the artwork and narratives
+of first-generation migrant artists, I show how art highlights various
+challenges that migrants confront in their process of immigration,
+like enduring physical pain, conforming to the institutions of the
+host society, navigating language barriers, confronting regular cultural
+clashes, accepting social estrangement, and coping with double consciousness.
+This paper shows how migrant art can serve as a semiotic
+object that reveals important features of past symbolic interactions
+between migrants and non-migrants and offers a channel through
+which non-migrants can potentially empathize more with migrants”Æ
+experiences. </p>
                             </div>
                             <img src="../assets/representation_img_1.jpg" width="700px" height="auto">
                         </div>
