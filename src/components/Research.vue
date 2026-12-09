@@ -47,7 +47,7 @@
                     <div class="intro-shortcut">
                         <!-- <h4>Main Research Areas</h4> -->
                         <ul>
-                            <li><a href="#section_1">Potential Migranta</a></li>
+                            <li><a href="#section_1">Potential Migrants</a></li>
                             <li><a href="#section_2">Impact of Migration Policies</a></li>
                             <li><a href="#section_3">Media Representation of Migrants</a></li>
                             <li><a href="#section_4">Normative Theories about Migration</a></li>
