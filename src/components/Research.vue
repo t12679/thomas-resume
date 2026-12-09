@@ -284,11 +284,11 @@ experiences. </p>
                                 </div></li>
                                 <li>    
                                     <b>Thomas, Jacob.</b> “From <i>‘Illegal’ to ‘Undocumented’—Anti-Immigrant Reactance toward a Ban of a Term Among Media 
-                                    Producers and Consumers.”</i> Under review in Journal of Communication. 
+                                    Producers and Consumers.”</i> in Journal of Communication. 
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob and Peng Huang.</b> <i>“The Strengths and Challenges of Cross-cultural Collaborative Field 
-                                    Research.”</i> Manuscript in preparation to be submitted to Qualitative Inquiry
+                                    Research.”</i> in Qualitative Inquiry
                                 </li>
                             </ul>
                         </div>
@@ -315,11 +315,11 @@ experiences. </p>
                             <ul>
                                 <li>
                                     <b>Thomas Jacob.</b> <i>“Incorporating the Concerns of Both Migrant-Sending and Migrant-Receiving Countries 
-                                    In International Migration Policymaking.”</i> Under review in Political Studies.
+                                    In International Migration Policymaking.”</i> in Political Studies.
                                 </li>
                                 <li>    
                                     <b>Thomas, Jacob.</b> <i>“How Assimilation(ism) Can Perpetuate the Problems of Migrant-Destination Societies: A Critically 
-                                    Reflexive Theory about What Societies Expect Their Immigrants to Become.”</i> Under review in Theory and Society.
+                                    Reflexive Theory about What Societies Expect Their Immigrants to Become.”</i> in Theory and Society.
                                 </li>
                             </ul>
                         </div>
@@ -355,17 +355,15 @@ experiences. </p>
                             <ul>
                                 <li>
                                     <b>Thomas, Jacob, Lemeng Liang, Shigeto Sonoda, and Yu Xie.</b> <i>“The Soft Power Cost of COVID-19: A Lose-Lose Outcome
-                                    for China and the United States.”</i> Under review in Chinese Journal of International Politics. 
+                                    for China and the United States.”</i> in Chinese Journal of International Politics. 
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob,</b><i>“Does the Race of Rapists and Rape Victims Matter for Abortion Opinions? Anti-Abortion 
-                                    Universalism Vs. Latent Racial Eugenicist Bias in American Attitudes Toward Abortion.”</i> Manuscript in 
-                                    preparation to be submitted to Proceedings of the National Academy of Sciences.
+                                    Universalism Vs. Latent Racial Eugenicist Bias in American Attitudes Toward Abortion.”</i> in Proceedings of the National Academy of Sciences.
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob,</b><i>“Does What We Can See Matter for American Opinion About Gun Regulation? Experimental Impact of 
-                                    Images of a Bleeding Dead Child and a “Good Guy With a Gun.”</i> Manuscript in preparation to be submitted to 
-                                    Sociological Science. 
+                                    Images of a Bleeding Dead Child and a “Good Guy With a Gun.”</i> in Sociological Science. 
                                 </li>
                             </ul>
                         </div>
