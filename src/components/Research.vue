@@ -100,7 +100,7 @@
                                      <img class="no_text_img" src="../assets/disenchantment_with_immigrant_dream_chart.jpg" width="600px" height="auto">
                                 </div></li>
                                 <li><div>
-                                    <p><b>Thomas, Jacob.</b> <i>“The Gendered Ways Familial Ties Reduce International Migration and Mobility.” </i> (Published in International Migration)</p>
+                                    <p><b> <a href="https://journals.sagepub.com/doi/pdf/10.1177/01979183251329050" target="_blank">Thomas, Jacob. "The Gendered Ways Families Reduce International Migration and Mobility." International Migration Review (2025).</a></p>
                                     <img class="no_text_img" src="../assets/family_impact_international_migration_chart.jpg" width="600px" height="auto">
                                 </div></li>
                                 <li>
