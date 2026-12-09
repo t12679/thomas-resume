@@ -24,7 +24,7 @@
         <div class="wrapper">
             <div class="teaching-exp">
                 <div class="experience">
-                    <h3>Research Assistant Professor</h3>
+                    <h3>Research Assistant Professor2</h3>
 
                     <div class="course-description-body">
                         <div class="flexbox-entry">
