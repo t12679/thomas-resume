@@ -209,19 +209,19 @@
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob.</b> <i>“Why a Targeted Travel Ban Mostly Reduced Visitors from Non-Targeted Countries: 
-                                    Heterogeneity in Unintended Consequences Across Visitor Origin and Stage of Policy Formation.”</i> Under review
+                                    Heterogeneity in Unintended Consequences Across Visitor Origin and Stage of Policy Formation.”</i>
                                     in European Sociological Review. 
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob.</b> <i>“What Types of Famous Political Dissidents Succeed in Emigrating 
                                         From Autocratic States?: 
-                                    An Individual-Level Analysis of Emigration Control in the People’s Republic of China.”</i> Under review in 
+                                    An Individual-Level Analysis of Emigration Control in the People’s Republic of China.”</i> in 
                                     European Political Science Review. 
                                 </li>
                     
                                 <li>
                                     <b>Thomas, Jacob.</b> <i>“Mathematically Modeling How Bureaucrat-Civilian Interactions In Decision-making of Visa Application
-                                    and Approval.”</i> Under review in Journal of Mathematical Sociology. 
+                                    and Approval.”</i> in Journal of Mathematical Sociology. 
                                 </li>
                                 <li>
                                     <b>Thomas, Jacob and Peng Huang.</b> <i>“Affinity and Inequality in the Global Structure of the Visa-Free Mobility
