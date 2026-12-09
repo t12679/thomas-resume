@@ -4,71 +4,72 @@
     </head>
     <body>
         <div class="header-image">
-            <img src="../assets/lecture_hall.jpg" class="" alt="'Lecture Lecture' by cogdogblog is marked with CC0 1.0.">
+            <img src="../assets/lecture_hall.jpg" alt="'Lecture Lecture' by cogdogblog is marked with CC0 1.0.">
         </div>
+
         <div class="wrapper">
             <div class="header">
                 <div class="header-body">
-                    <h3>Jacob's Teaching Experience and Philosphy</h3>
-                    <p>Between Beijing Foreign Studies University, UCLA, and CUHK, Jacob has taught a diverse range of students in
-                    terms of age, culture, ethnicity, and class in distinct institutional contexts.</p>
-                    <p>My general teaching objectives are to have his students:</p>
+                    <h3>Jacob's Teaching Experience and Philosophy</h3>
+                    <p>Between Beijing Foreign Studies University, UCLA, and CUHK, Jacob has taught a diverse range of students in terms of age, culture, ethnicity, and class in distinct institutional contexts.</p>
+                    <p>His general teaching objectives are to have his students:</p>
                     <ol>
                         <li>connect what they learn in class to what they observe in society,</li>
-                        <li> acquire tacit knowledge through regular exercises in research methods, and</li>
-                        <li>cultivate creative life-long habits ofeducating the self and society throughout their personal and professional life. </li>
+                        <li>acquire tacit knowledge through regular exercises in research methods, and</li>
+                        <li>cultivate creative life-long habits of educating the self and society throughout their personal and professional life.</li>
                     </ol>
-                    <p>He succeeds in these objectives whenever his students respectively describe observing examples of what he has taught them, become more
-                    confident and resourceful in drawing upon the methods he introduced to them, and teach him or inspire him
-                    with new research ideas.</p>
+                    <p>He succeeds in these objectives whenever his students respectively describe observing examples of what he has taught them, become more confident and resourceful in drawing upon the methods he introduced to them, and teach him or inspire him with new research ideas.</p>
                 </div>
             </div>
-
-<div class="wrapper">
-    <div class="teaching-exp">
-        <div class="experience">
-            <h3>Corvinus University of Budapest</h3>
-            <h4>Assistant Professor</h4>
-
-            <div class="course-description-body">
-                <div class="flexbox-entry">
-                    <div class="entry">
-                        <p class="date-endpoints">Fall 2026</p>
-                        <p>Qualitative and Quantitative Methods for Analyzing Textual Data, Corvinus University of Budapest, Department of Sociology</p>
-                    </div>
-                </div>
-                <div class="side-image space-down">
-                    <img src="../assets/textual_data_methods.jpg" width="700">
-                </div>
-            </div>
-
-            <div class="course-description-body">
-                <div class="flexbox-entry">
-                    <div class="entry">
-                        <p class="date-endpoints">Fall 2024, Spring 2025, Fall 2025 and Spring 2025</p>
-                        <p>Globalization and Global Social Change, Corvinus University of Budapest, Department of Sociology</p>
-                    </div>
-                </div>
-                <div class="side-image space-down">
-                    <img src="../assets/globalization.jpg" width="700">
-                </div>
-            </div>
-
-            <div class="course-description-body">
-                <div class="flexbox-entry">
-                    <div class="entry">
-                        <p class="date-endpoints">Fall 2024</p>
-                        <p>Global Social Change and Global Inequalities (with Noémi Katona), Corvinus University of Budapest, Department of Sociology</p>
-                    </div>
-                </div>
-                <div class="side-image space-down">
-                    <img src="../assets/global_inequalities.jpg" width="700">
-                </div>
-            </div>
-
         </div>
-    </div>
-</div>
+
+        <div class="wrapper">
+            <div class="teaching-exp">
+                <div class="experience">
+                    <h3>Corvinus University of Budapest</h3>
+                    <h4>Assistant Professor</h4>
+
+                    <div class="course-description-body">
+                        <div class="flexbox-entry">
+                            <div class="entry">
+                                <p class="date-endpoints">Fall 2026</p>
+                                <p>Qualitative and Quantitative Methods for Analyzing Textual Data, Corvinus University of Budapest, Department of Sociology</p>
+                            </div>
+                        </div>
+                        <div class="side-image space-down">
+                            <img src="../assets/textual_data_methods.jpg" width="700">
+                        </div>
+                    </div>
+
+                    <div class="course-description-body">
+                        <div class="flexbox-entry">
+                            <div class="entry">
+                                <p class="date-endpoints">Fall 2024, Spring 2025, Fall 2025 and Spring 2025</p>
+                                <p>Globalization and Global Social Change, Corvinus University of Budapest, Department of Sociology</p>
+                            </div>
+                        </div>
+                        <div class="side-image space-down">
+                            <img src="../assets/globalization.jpg" width="700">
+                        </div>
+                    </div>
+
+                    <div class="course-description-body">
+                        <div class="flexbox-entry">
+                            <div class="entry">
+                                <p class="date-endpoints">Fall 2024</p>
+                                <p>Global Social Change and Global Inequalities (with Noémi Katona), Corvinus University of Budapest, Department of Sociology</p>
+                            </div>
+                        </div>
+                        <div class="side-image space-down">
+                            <img src="../assets/global_inequalities.jpg" width="700">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </body>
+</template>
             
         </div>
         <div class="wrapper">
