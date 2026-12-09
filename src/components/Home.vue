@@ -116,7 +116,7 @@
 
                 <div class="side-info">
 
-                    <img src="../assets/reserve/IMG_1041_1.jpg" alt="Thomas">
+                    <img src="../assets/reserve/photo_of_me.jpeg" alt="Thomas">
 
                     <div class="position">
                         <h3>Jacob Richard2 Thomas(唐龙)</h3>
