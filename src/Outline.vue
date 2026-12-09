@@ -50,7 +50,7 @@ watch(
                 <RouterLink to="/research" id="Research">Research</RouterLink>
                 <RouterLink to="/teaching" id="Teaching">Teaching</RouterLink>
                 <RouterLink to="/awards" id="Awards">Awards</RouterLink>
-                <a id="CV" href="dist/cv_thomas_new.pdf">CV</a>
+                <a id="CV" href="/cv_thomas_new.pdf">CV</a>
                 <RouterLink to="/aboutme" id="AboutMe">About Me</RouterLink>
             </div>
           </div>
