@@ -335,18 +335,10 @@ experiences. </p>
                     <div class="research-listing-content">
                         <div class="research-listing-content-description description-two wrapper">
                             <div class="description-text">
-                                <p>The research interests of <b>Jacob Thomas</b> focus on the <span>public opinion 
-                                research about international relations and contentious issues.</span> <b>Thomas</b> 
-                                investigates how the public perceives and evaluates the actions and 
-                                policies of different countries and actors in the global arena, and 
-                                how these opinions are influenced by various factors, such as the media,
-                                 cultural attachments,  political ideology, and  emotional-visceral reaction to imagery/stories. He examines the cases of 
-                                various international relations and contentious issues, such as the 
-                                <span>COVID-19 pandemic, the abortion controversy, concerns about racial miscegenation, and the gun regulation debate,</span> 
-                                and how they affect the attitudes and behaviors of the public in 
-                                different countries, primarily in the United States. He uses a range of methods and data, 
-                                such as surveys, experiments, interviews, and content analysis, to provide a comprehensive and rigorous 
-                                assessment of the public opinion research about international relations and contentious issues.</p>
+                                <p>
+                                </span> <b>Thomas</b> 
+                                also investigates:
+                            <a href="https://journals.sagepub.com/doi/pdf/10.1177/01925121241304720" target="_blank">Thomas, Jacob Richard, Lemeng Liang, Shigeto Sonoda, and Yu Xie. "The soft power cost of COVID-19 in OECD countries: a lose–lose outcome for China and the United States." International Political Science Review (2025): 01925121241304720.</a></p>
                             </div>
                             <img src="../assets/img_brian.jpg" width="600px" height="auto" alt="Photo by Brian Stauffer(used for non-commercial purpose)">
                         </div>
