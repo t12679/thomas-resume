@@ -44,11 +44,11 @@
                                 
                                 <p>Social Research Methods: Text Analysis. Corvinus University of Budapest, Departments of International Relations and Communication/Media Studies, Fall 2026 (Course Leader).</p>
 
-                                <p class="date-endpoints">Fall 2024, Spring 2025, Fall 2025 and Spring 2025</p>
-                                <p>Globalization and Global Social Change, Corvinus University of Budapest, Department of Sociology</p>
+                              
+                                <p>Global Social Change and Inequalities, Corvinus University of Budapest, Department of Sociology, Fall 2024 (with Noemi Katona)</p>
 
-                                <p class="date-endpoints">Fall 2024</p>
-                                <p>Global Social Change and Global Inequalities (with Noémi Katona), Corvinus University of Budapest, Department of Sociology</p>
+                             
+                                <p>Globalization and Social Change (for Sociology Students), Corvinus University of Budapest, Department of Sociology, Fall 2024 and 2025 (with Attila Melegh)</p>
 
                             </div>
                         </div>
