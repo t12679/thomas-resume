@@ -1,8 +1,6 @@
 
-    <head>
-        <meta name="google-site-verification" content="fKQtY9HuzEjunquEyrMdubf3uSCu-oJuJf5-Y6nv7uI" />
-    </head>
-    <body>
+    <template>
+    <div>
         <div class="header-image">
             <img src="../assets/lecture_hall.jpg" alt="'Lecture Lecture' by cogdogblog is marked with CC0 1.0.">
         </div>
@@ -22,11 +20,12 @@
                 </div>
             </div>
         </div>
-        
+
         <div class="wrapper">
             <div class="teaching-exp">
                 <div class="experience">
                     <h3>Research Assistant Professor</h3>
+
                     <div class="course-description-body">
                         <div class="flexbox-entry">
                             <div class="entry">
@@ -47,10 +46,12 @@
                             </div>
                         </div>
                     </div>
+
                 </div>
             </div>
         </div>
-    </body>
+    </div>
+</template>
                         <div class="side-image space">
                             <div class="image-header">
                                 <p>The jobs that Masters students at CUHK most want to have 
