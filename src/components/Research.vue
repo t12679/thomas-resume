@@ -335,11 +335,6 @@ experiences. </p>
                     <div class="research-listing-content">
                         <div class="research-listing-content-description description-two wrapper">
                             <div class="description-text">
-                                <p>
-                                <b>Thomas</b> 
-                                also investigates:
-                            <a href="https://journals.sagepub.com/doi/pdf/10.1177/01925121241304720" target="_blank">Thomas, Jacob Richard, Lemeng Liang, Shigeto Sonoda, and Yu Xie. 
-                                "The soft power cost of COVID-19 in OECD countries: a lose–lose outcome for China and the United States." International Political Science Review (2025): 01925121241304720.</a></p>
                                 <div class="description-text">
     <p>
         <b>Thomas</b> also investigates:
