@@ -23,12 +23,58 @@
                     with new research ideas.</p>
                 </div>
             </div>
+
+<div class="wrapper">
+    <div class="teaching-exp">
+        <div class="experience">
+            <h3>Corvinus University of Budapest</h3>
+            <h4>Assistant Professor</h4>
+
+            <div class="course-description-body">
+                <div class="flexbox-entry">
+                    <div class="entry">
+                        <p class="date-endpoints">Fall 2026</p>
+                        <p>Qualitative and Quantitative Methods for Analyzing Textual Data, Corvinus University of Budapest, Department of Sociology</p>
+                    </div>
+                </div>
+                <div class="side-image space-down">
+                    <img src="../assets/textual_data_methods.jpg" width="700">
+                </div>
+            </div>
+
+            <div class="course-description-body">
+                <div class="flexbox-entry">
+                    <div class="entry">
+                        <p class="date-endpoints">Fall 2024, Spring 2025, Fall 2025 and Spring 2025</p>
+                        <p>Globalization and Global Social Change, Corvinus University of Budapest, Department of Sociology</p>
+                    </div>
+                </div>
+                <div class="side-image space-down">
+                    <img src="../assets/globalization.jpg" width="700">
+                </div>
+            </div>
+
+            <div class="course-description-body">
+                <div class="flexbox-entry">
+                    <div class="entry">
+                        <p class="date-endpoints">Fall 2024</p>
+                        <p>Global Social Change and Global Inequalities (with Noémi Katona), Corvinus University of Budapest, Department of Sociology</p>
+                    </div>
+                </div>
+                <div class="side-image space-down">
+                    <img src="../assets/global_inequalities.jpg" width="700">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
             
         </div>
         <div class="wrapper">
             <div class="teaching-exp">
                 <div class="experience">
-                    <h3>Research Assistant Professor2</h3>
+                    <h3>Research Assistant Professor</h3>
                     <div class="course-description-body">
                         <div class="flexbox-entry">
                             <div class="entry">
