@@ -1,4 +1,4 @@
-<template>
+
     <head>
         <meta name="google-site-verification" content="fKQtY9HuzEjunquEyrMdubf3uSCu-oJuJf5-Y6nv7uI" />
     </head>
@@ -22,26 +22,7 @@
                 </div>
             </div>
         </div>
-
-        <div class="wrapper">
-            <div class="teaching-exp">
-                <div class="experience">
-                    <h3>Research Assistant Professor</h3>
-                    <div class="course-description-body">
-                        <div class="flexbox-entry">
-                            <div class="entry">
-                                <p class="date-endpoints">Spring 2022 and Spring 2023</p>
-                                <p>Qualitative Research Methods, the Chinese University of Hong Kong Department of Sociology</p>
-                            </div>
-                        </div>
-                        <div class="side-image space-down">
-                            <img src="../assets/qualitative_methods.jpg" width="700">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+        
         <div class="wrapper">
             <div class="teaching-exp">
                 <div class="experience">
@@ -70,7 +51,6 @@
             </div>
         </div>
     </body>
-</template>
                         <div class="side-image space">
                             <div class="image-header">
                                 <p>The jobs that Masters students at CUHK most want to have 
