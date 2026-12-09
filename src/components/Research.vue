@@ -19,6 +19,7 @@
                 <h1>RESEARCH</h1>
                 <div class="intro-body">
                     <div class="intro-text">
+                        <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/symb.1219" target="_blank">Art as a Channel and Embodiment of Symbolic Interaction Between Migrants and Non-Migrants</a>
                         The research  of <b>Jacob Thomas</b> connects the fields of international migration control, inequality, and law by 
                         generating knowledge and theories about what ties people to their society and why we do not observe more international migration.
                         He focuses on how migration policies, bureaucracies, and social-cultural forces interact on multiple levels of society to prevent many 
