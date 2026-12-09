@@ -60,7 +60,7 @@
                 <div class="research-listing" id="section_1">
                     <div class="research-listing-title" >
                         <div class="wrapper">
-                            <h2>RESEARCH ABOUT POTENTIAL IMMIGRANTS</h2>
+                            <h2>RESEARCH ABOUT POTENTIAL MIGRANTS</h2>
                         </div>
                         <div class="flexbox wrapper">
                         </div>
