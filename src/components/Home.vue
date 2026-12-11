@@ -1,3 +1,4 @@
+
 <template>
     <head>
         <meta name="google-site-verification" content="fKQtY9HuzEjunquEyrMdubf3uSCu-oJuJf5-Y6nv7uI" />
@@ -6,107 +7,6 @@
     <body>
         <div class="home-intro-images">
             <img src="../assets/dr_thomas_slider.png" width="100%" style="margin:top:100px">
-        </div>
-
-        <!-- BOOK TOUR -->
-
-        <div class="wrapper">
-            <section class="book-tour" aria-labelledby="book-tour-title">
-
-                <div class="book-tour-header">
-                    <h2 id="book-tour-title">Book Tour</h2>
-                    <p>Denial, Deterrence, and Disenchantment</p>
-                </div>
-
-                <div class="book-tour-content">
-
-                    <div class="book-tour-description">
-
-                        <h3>A global book tour</h3>
-
-                        <p>
-                            I have already presented the theories and empirical findings of
-                            <i>Denial, Deterrence, and Disenchantment</i> at
-                            <strong>10 institutions/conferences across 8 European countries</strong>
-                            over the previous months, and I will continue a global book tour
-                            for the next 15 months, crossing through the following
-                            continents/countries listed in my schedule below:
-                        </p>
-
-                        <div class="book-tour-invitation">
-
-                            <h3>Interested in hosting a presentation?</h3>
-
-                            <p>
-                                If you would like me to present to your local scholarly/intellectual
-                                community at a venue (e.g., workshop, colloquia, classes,
-                                independent bookstores, libraries, relevant conferences),
-                                please contact me by email at
-                                <a href="mailto:jrt@uni-corvinus.hu">
-                                    <strong>jrt@uni-corvinus.hu</strong>
-                                </a>,
-                                and I will do what I can to logistically fit it into my schedule.
-                            </p>
-
-                            <p class="book-tour-expenses">
-                                I can cover all my travel expenses, so I do not require or
-                                expect any honorarium, travel reimbursement, or other
-                                financial support.
-                            </p>
-
-                            <a class="book-tour-contact" href="mailto:jrt@uni-corvinus.hu">
-                                Get in touch
-                            </a>
-
-                        </div>
-                    </div>
-
-                    <div class="book-tour-schedule">
-
-                        <h3>General schedule</h3>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">December 2026 – January 2027</p>
-                            <p class="tour-destination">
-                                Northeast Asia: Hong Kong/China, Japan, Taiwan, South Korea
-                            </p>
-                        </div>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">January – May/June 2027</p>
-                            <p class="tour-destination">
-                                The US, Canada, Latin America/Caribbean
-                            </p>
-                        </div>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">June – July 2027</p>
-                            <p class="tour-destination">Europe</p>
-                        </div>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">August – September 2027</p>
-                            <p class="tour-destination">
-                                Australia, New Zealand, Pacific Islands
-                            </p>
-                        </div>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">September – December 2027</p>
-                            <p class="tour-destination">Europe</p>
-                        </div>
-
-                        <div class="tour-stop">
-                            <p class="tour-date">December 2027 onward</p>
-                            <p class="tour-destination">
-                                Africa, Middle East, and additional destinations
-                                in Asia and the Americas
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-            </section>
         </div>
 
         <!-- ABOUT ME -->
@@ -221,6 +121,107 @@
 
                 </div>
             </div>
+        </div>
+
+        <!-- BOOK TOUR -->
+
+        <div class="wrapper">
+            <section class="book-tour" aria-labelledby="book-tour-title">
+
+                <div class="book-tour-header">
+                    <h2 id="book-tour-title">Book Tour</h2>
+                    <p>Denial, Deterrence, and Disenchantment</p>
+                </div>
+
+                <div class="book-tour-content">
+
+                    <div class="book-tour-description">
+
+                        <h3>A global book tour</h3>
+
+                        <p>
+                            I have already presented the theories and empirical findings of
+                            <i>Denial, Deterrence, and Disenchantment</i> at
+                            <strong>10 institutions/conferences across 8 European countries</strong>
+                            over the previous months, and I will continue a global book tour
+                            for the next 15 months, crossing through the following
+                            continents/countries listed in my schedule below:
+                        </p>
+
+                        <div class="book-tour-invitation">
+
+                            <h3>Interested in hosting a presentation?</h3>
+
+                            <p>
+                                If you would like me to present to your local scholarly/intellectual
+                                community at a venue (e.g., workshop, colloquia, classes,
+                                independent bookstores, libraries, relevant conferences),
+                                please contact me by email at
+                                <a href="mailto:jrt@uni-corvinus.hu">
+                                    <strong>jrt@uni-corvinus.hu</strong>
+                                </a>,
+                                and I will do what I can to logistically fit it into my schedule.
+                            </p>
+
+                            <p class="book-tour-expenses">
+                                I can cover all my travel expenses, so I do not require or
+                                expect any honorarium, travel reimbursement, or other
+                                financial support.
+                            </p>
+
+                            <a class="book-tour-contact" href="mailto:jrt@uni-corvinus.hu">
+                                Get in touch
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="book-tour-schedule">
+
+                        <h3>General schedule</h3>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">December 2026 – January 2027</p>
+                            <p class="tour-destination">
+                                Northeast Asia: Hong Kong/China, Japan, Taiwan, South Korea
+                            </p>
+                        </div>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">January – May/June 2027</p>
+                            <p class="tour-destination">
+                                The US, Canada, Latin America/Caribbean
+                            </p>
+                        </div>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">June – July 2027</p>
+                            <p class="tour-destination">Europe</p>
+                        </div>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">August – September 2027</p>
+                            <p class="tour-destination">
+                                Australia, New Zealand, Pacific Islands
+                            </p>
+                        </div>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">September – December 2027</p>
+                            <p class="tour-destination">Europe</p>
+                        </div>
+
+                        <div class="tour-stop">
+                            <p class="tour-date">December 2027 onward</p>
+                            <p class="tour-destination">
+                                Africa, Middle East, and additional destinations
+                                in Asia and the Americas
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
         </div>
 
     </body>
